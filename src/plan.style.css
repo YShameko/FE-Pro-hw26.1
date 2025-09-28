@@ -1,0 +1,9 @@
+.plan {
+    color: black;
+    font-size: 24px;
+}
+
+.active {
+    text-decoration: underline;
+    font-weight: 700;
+}
